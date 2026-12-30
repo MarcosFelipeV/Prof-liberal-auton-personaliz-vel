@@ -1,0 +1,8 @@
+{
+  "name": "Remix HoraNobre",
+  "description": "Agenda online, gestão de serviços, lembretes automáticos e painel financeiro para profissionais liberais.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
